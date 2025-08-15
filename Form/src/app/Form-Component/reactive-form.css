@@ -1,0 +1,88 @@
+/* Container styles */
+form {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+/* Headings */
+.heading h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form fields */
+.form-field,
+.two-col,
+.address {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.label-color {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* Inputs & Selects */
+input,
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  border-color: #66afe9;
+  box-shadow: 0 0 3px rgba(102, 175, 233, 0.6);
+}
+
+/* Radio buttons inline */
+.flex-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Error messages */
+.alert small,
+.error small,
+.error-phone small,
+.error-checkbox small {
+  color: red;
+  font-size: 12px;
+}
+
+/* Submit button */
+input[type="submit"] {
+  background-color: #4caf50;
+  color: white;
+  font-size: 16px;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+/* Address group styling */
+.address h3 {
+  margin-bottom: 10px;
+  color: #444;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
